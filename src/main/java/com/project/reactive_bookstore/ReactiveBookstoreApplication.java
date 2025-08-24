@@ -1,0 +1,13 @@
+package com.project.reactive_bookstore;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class ReactiveBookstoreApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(ReactiveBookstoreApplication.class, args);
+	}
+
+}
